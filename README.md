@@ -4,7 +4,7 @@ A **Batman-inspired Batcomputer interface** that allows users to interact with a
 
 The system uses **OpenCV and MediaPipe** for hand tracking and gesture recognition, and a Python visualization module to render and control a globe interface.
 
-This project simulates a **Jarvis/Batcave style global control system** where users can rotate, zoom, and manipulate a globe using natural hand movements.
+This project simulates a **Batcave style global control system** where users can rotate, zoom, and manipulate a globe using natural hand movements.
 
 ---
 
@@ -204,7 +204,7 @@ globe.py
 
 # 🦇 Inspiration
 
-Inspired by the **Batcomputer** and **Jarvis-style AI control systems** that allow natural human interaction with complex digital interfaces.
+Inspired by the **Batcomputer** and **AI control systems** that allow natural human interaction with complex digital interfaces.
 
 ---
 
