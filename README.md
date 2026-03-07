@@ -102,7 +102,7 @@ requirements.txt
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/batcomputer.git
+git clone https://github.com/jaiganesh2108/batcomputer.git
 cd batcomputer
 ```
 
