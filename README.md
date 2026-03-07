@@ -8,7 +8,7 @@ This project simulates a **Batcave style global control system** where users can
 
 ---
 
-<img width="500" height="300" alt="Screenshot (422)" src="https://github.com/user-attachments/assets/fbe8a67c-a7b2-4113-81c7-fe0453486df0" />
+<img width="800" height="500" alt="Screenshot (422)" src="https://github.com/user-attachments/assets/fbe8a67c-a7b2-4113-81c7-fe0453486df0" />
 
 ---
 
